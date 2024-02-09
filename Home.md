@@ -1,11 +1,10 @@
-# Project Name - Pace University Capstone Project
+# Diverse Reads - Pace University Capstone Project
 
 ***
 
 ## Project Description
 
-Your Project Description goes here.
-
+Recommendation systems are incredibly popular these days, though most of these suffer from racial and popularity biases which makes finding books from diverse and less popular authors difficult. We aim to create an alternate recommendation system that can prioritize these authors based on a user's preferences. We also plan to have an E-Commerce site attached to offer easy purchase of recommended books.
 ***
 
 ## Team Members
