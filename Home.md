@@ -100,7 +100,7 @@ For icons please refer - https://devicon.dev
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20Code%20Avengers.pdf) | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
 
 
 ***
