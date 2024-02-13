@@ -1,4 +1,4 @@
-# Diverse Reads - Pace University Capstone Project
+# Site Name Here
 
 ***
 
