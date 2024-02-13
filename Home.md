@@ -14,7 +14,9 @@ Recommendation systems are incredibly popular these days, though most of these s
     <td align="center" valign="center">
  	<img src="https://avatars.githubusercontent.com/u/64671049?v=4" width="250">
 	<br />Jimmy Karoly
+	<br>
 	<em>Scrum Master</em>
+	</br>
 	(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)
     </td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/120515043?v=4" width="250"><br />Dhanasri Salla(<a href="mailto:ds28271n@pace.edu">ds28271n@pace.edu</a>)</td> 
