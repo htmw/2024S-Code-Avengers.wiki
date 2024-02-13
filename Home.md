@@ -12,16 +12,16 @@ Recommendation systems are incredibly popular these days, though most of these s
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/64671049?v=4" width="250"><br />Jimmy Karoly(<a href="mailto:student pace email id">jk52340n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/114888306?v=4" width="250"><br />Sai Sandeep Mandava(<a href="mailto:student pace email id">sm22201n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158773101?v=4" width="250"><br />Praveen Raj Gujju(<a href="mailto:student pace email id">pg41335n@pace.edu</a>)</td>
-  </tr>
-  <tr>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158773024?s=400&u=ebbf934887e194c6cbb4a5decd55e82ff7c3da5a&v=4" width="250"><br />Sairam Vinjamoori(<a href="mailto:student pace email id">SV16921N@PACE.EDU</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/146563432?v=4" width="250"><br />Krushal Rama(<a href="mailto:student pace email id">kr97409n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/120515043?v=4" width="250"><br />Dhanasri Salla(<a href="mailto:student pace email id">ds28271n@pace.edu</a>)</td> 
-  </tr>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/114888306?v=4" width="250"><br />Sai Sandeep Mandava(<a href="mailto:student pace email id">sm22201n@pace.edu</a>)</td>
+    </tr>
   <tr>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158773101?v=4" width="250"><br />Praveen Raj Gujju(<a href="mailto:student pace email id">pg41335n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158776009?v=4" width="250"><br />Anusha Meka(<a href="mailto:student pace email id">am67344n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158773024?s=400&u=ebbf934887e194c6cbb4a5decd55e82ff7c3da5a&v=4" width="250"><br />Sairam Vinjamoori(<a href="mailto:student pace email id">SV16921N@PACE.EDU</a>)</td>
+   </tr>
+  <tr>
+   <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/146563432?v=4" width="250"><br />Krushal Rama(<a href="mailto:student pace email id">kr97409n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/87108748?v=4" width="250"><br />Alekhya Bommineni(<a href="mailto:student pace email id">ab97535n@pace.edu</a>)</td>
   </tr>
 </table>
