@@ -4,7 +4,10 @@
 
 ## Project Description
 
-Recommendation systems are incredibly popular these days, though most of these suffer from racial and popularity biases which makes finding books from diverse and less popular authors difficult. We aim to create an alternate recommendation system that can prioritize these authors based on a user's preferences. We also plan to have an E-Commerce site attached to offer easy purchase of recommended books.
+We plan to create a website that can function as a book e-commerce site with a robust recommendation engine that can help users find new authors and books they otherwise would have trouble finding. 
+The ML Model will take different diversity metrics into account and be able to find new authors, books, or genres of writing that they user will be interested in.
+The site itself will contain a modern UI with wish list features and full e-commerce functionality. 
+
 ***
 
 ## Team Members
