@@ -11,7 +11,12 @@ Recommendation systems are incredibly popular these days, though most of these s
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/64671049?v=4" width="250"><br />Jimmy Karoly(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)</td>
+    <td align="center" valign="center">
+ 	<img src="https://avatars.githubusercontent.com/u/64671049?v=4" width="250">
+	<br />Jimmy Karoly
+	<em>Scrum Master</em>
+	(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)
+    </td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/120515043?v=4" width="250"><br />Dhanasri Salla(<a href="mailto:ds28271n@pace.edu">ds28271n@pace.edu</a>)</td> 
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/114888306?v=4" width="250"><br />Sai Sandeep Mandava(<a href="mailto:sm22201n@pace.edu">sm22201n@pace.edu</a>)</td>
     </tr>
