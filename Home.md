@@ -17,7 +17,7 @@ Recommendation systems are incredibly popular these days, though most of these s
 	<br>
 	<em>Scrum Master</em>
 	</br>
-	</br>(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)
+	<br>(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)</br>
     </td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/120515043?v=4" width="250"><br />Dhanasri Salla(<a href="mailto:ds28271n@pace.edu">ds28271n@pace.edu</a>)</td> 
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/114888306?v=4" width="250"><br />Sai Sandeep Mandava(<a href="mailto:sm22201n@pace.edu">sm22201n@pace.edu</a>)</td>
