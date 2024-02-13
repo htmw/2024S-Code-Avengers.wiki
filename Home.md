@@ -17,7 +17,7 @@ Recommendation systems are incredibly popular these days, though most of these s
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="[Link to your teammate photo on github](https://avatars.githubusercontent.com/u/158773024?s=400&u=ebbf934887e194c6cbb4a5decd55e82ff7c3da5a&v=4)" width="250"><br />Sairam Vinjamoori(<a href="mailto:student pace email id">SV16921N@PACE.EDU</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
   </tr>
   <tr>
