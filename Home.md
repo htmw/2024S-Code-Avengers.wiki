@@ -21,11 +21,11 @@ Recommendation systems are incredibly popular these days, though most of these s
     </td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/120515043?v=4" width="250">
 	<br />Dhanasri Salla
-	<br /> <em>Machine Learning Engineer
+	<br /> <em>Machine Learning Engineer</em>
 	<br />(<a href="mailto:ds28271n@pace.edu">ds28271n@pace.edu</a>)</td> 
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/114888306?v=4" width="250">
 	<br />Sai Sandeep Mandava
-	<br /><em>Machine Learning Engineer
+	<br /><em>Machine Learning Engineer</em>
 	<br />(<a href="mailto:sm22201n@pace.edu">sm22201n@pace.edu</a>)</td>
     </tr>
   <tr>
@@ -37,11 +37,20 @@ Recommendation systems are incredibly popular these days, though most of these s
 	<br />Anusha Meka
 	<br /><em>Developer</em>
 	<br />(<a href="mailto:am67344n@pace.edu">am67344n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158773024?s=400&u=ebbf934887e194c6cbb4a5decd55e82ff7c3da5a&v=4" width="250"><br />Sairam Vinjamoori(<a href="mailto:sv16921n@pace.edu">sv16921n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/158773024?s=400&u=ebbf934887e194c6cbb4a5decd55e82ff7c3da5a&v=4" width="250">
+	<br />Sairam Vinjamoori
+	<br /><em>Developer</em>
+	<br />(<a href="mailto:sv16921n@pace.edu">sv16921n@pace.edu</a>)</td>
    </tr>
   <tr>
-   <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/146563432?v=4" width="250"><br />Krushal Rama(<a href="mailto:kr97409n@pace.edu">kr97409n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/87108748?v=4" width="250"><br />Alekhya Bommineni(<a href="mailto:ab97535n@pace.edu">ab97535n@pace.edu</a>)</td>
+   <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/146563432?v=4" width="250">
+	<br />Krushal Rama
+	<br /><em>Developer></em>
+	<br />(<a href="mailto:kr97409n@pace.edu">kr97409n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/87108748?v=4" width="250">
+	<br />Alekhya Bommineni
+	<br /><em>Developer</em>
+	<br />(<a href="mailto:ab97535n@pace.edu">ab97535n@pace.edu</a>)</td>
   </tr>
 </table>
 
