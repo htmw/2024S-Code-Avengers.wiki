@@ -45,7 +45,7 @@ Recommendation systems are incredibly popular these days, though most of these s
   <tr>
    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/146563432?v=4" width="250">
 	<br />Krushal Rama
-	<br /><em>Developer></em>
+	<br /><em>Developer</em>
 	<br />(<a href="mailto:kr97409n@pace.edu">kr97409n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/87108748?v=4" width="250">
 	<br />Alekhya Bommineni
