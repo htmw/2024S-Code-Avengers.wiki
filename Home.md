@@ -109,8 +109,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%203.png)
