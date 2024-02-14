@@ -50,7 +50,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 	<br />Krushal Rama
 	<br /><em>Developer</em>
 	<br />(<a href="mailto:kr97409n@pace.edu">kr97409n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/87108748?v=4" width="250">
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024S-Code-Avengers/assets/87108748/da843ed4-435e-44a2-91e0-ac404fd64587" width="250">
 	<br />Alekhya Bommineni
 	<br /><em>Developer</em>
 	<br />(<a href="mailto:ab97535n@pace.edu">ab97535n@pace.edu</a>)</td>
@@ -71,6 +71,7 @@ An overview of how you are going to implement this project goes here
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="ReactJS" alt="ReactJS" width="120" height="120" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain-wordmark.svg" title="HTML5" alt="HTML5" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" title="CSS3" alt="CSS3" width="120" height="120" />
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-plain-wordmark.svg" title="PyTorch" alt="PyTorch" width="120" height="120" />
+
 
 
 
