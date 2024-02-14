@@ -89,14 +89,14 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() 
+1. [Watch Deliverable 1 Presentation Video]() | [Download Presentation 1 Video]()
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ### Retrospectives
 
-1. [Watch Retrospective 1]() | [Download Retrospective Video]()
+1. [Watch Retrospective 1]() | [Download Retrospective 1 Video]()
 
 ### Team Working Agreement
 
