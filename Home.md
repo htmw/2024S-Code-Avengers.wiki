@@ -96,7 +96,7 @@ For icons please refer - https://devicon.dev
 
 ### Retrospectives
 
-1. [Retrospective 1 Recording]()
+1. [Watch Retrospective 1]() | [Download Retrospective Video]()
 
 ### Team Working Agreement
 
