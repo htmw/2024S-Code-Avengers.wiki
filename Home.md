@@ -94,9 +94,9 @@ For icons please refer - https://devicon.dev
 <br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
-### Sprint Burndown Charts and Completed Tasks
+### Retrospectives
 
-1. [Sprint 1 Completed Tasks]()
+1. [Retrospective 1 Recording]()
 
 ### Team Working Agreement
 
