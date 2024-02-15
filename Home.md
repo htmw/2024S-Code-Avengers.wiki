@@ -65,12 +65,6 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 ***
 
-## Project Design
-
-
-An overview of how you are going to implement this project goes here
-
-***
 
 ### Languages and Tools
 
