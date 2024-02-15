@@ -2,7 +2,7 @@
 <table >
   <tr>
     <td align="center" valign="center" >
- 	<img src="https://github.com/htmw/2024S-Code-Avengers/blob/main/Untitled.png" width="1250" height="250">
+ 	<img src="https://github.com/htmw/2024S-Code-Avengers/blob/main/Untitled.png" width="1250" height="300">
     </td></tr>
 </table>
 
