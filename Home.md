@@ -112,6 +112,6 @@ For icons please refer - https://devicon.dev
 ### Product Personas
 [Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
 <br/>
-[Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
+[Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%202.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%203.png)
