@@ -90,14 +90,14 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video]() | [Download Presentation 1 Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/LANPGVVcjNg) | [Download Presentation 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Team%205%20Code%20Avengers.mp4)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ### Retrospectives
 
-1. [Watch Retrospective 1]() | [Download Retrospective 1 Video]()
+1. [Watch Retrospective 1](https://www.youtube.com/watch?v=6Nb_6NmrAQE) | [Download Retrospective 1 Video]()
 
 ### Team Working Agreement
 
