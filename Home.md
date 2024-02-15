@@ -81,7 +81,7 @@ An overview of how you are going to implement this project goes here
 
 
 
-For icons please refer - https://devicon.dev 
+
  
 ***
 
