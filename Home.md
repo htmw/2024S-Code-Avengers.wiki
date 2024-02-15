@@ -1,5 +1,10 @@
 # Book Buddy
-<img src="https://github.com/htmw/2024S-Code-Avengers/blob/main/Untitled.png>
+<table >
+  <tr>
+    <td align="center" valign="center">
+ 	<img src="https://github.com/htmw/2024S-Code-Avengers/blob/main/Untitled.png">
+    </td></tr>
+</table>
 
 ***
 
