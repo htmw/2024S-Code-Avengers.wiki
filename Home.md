@@ -24,7 +24,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
  	<img src="https://avatars.githubusercontent.com/u/64671049?v=4" width="250">
 	<br />Jimmy Karoly
 	<br>
-	<em>Scrum Master</em>
+	<em>Scrum Master/Developer</em>
 	</br>
 	<br>(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)</br>
     </td>
