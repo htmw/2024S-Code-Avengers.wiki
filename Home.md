@@ -93,8 +93,8 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/LANPGVVcjNg) | [Download Presentation 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Team%205%20Code%20Avengers.mp4)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ### Retrospectives
