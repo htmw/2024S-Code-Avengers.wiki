@@ -14,6 +14,8 @@ We plan to create a website that can function as a book e-commerce site with a r
 The ML Model will take different diversity metrics into account and be able to find new authors, books, or genres of writing that they user will be interested in.
 The site itself will contain a modern UI with wish list features and full e-commerce functionality. 
 
+[Project Description as PDF]() |  [Project Description as Word Document]()
+
 ***
 
 ## Team Members
@@ -96,10 +98,15 @@ The site itself will contain a modern UI with wish list features and full e-comm
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+
 
 ### Retrospectives
 
 1. [Watch Retrospective 1](https://www.youtube.com/watch?v=6Nb_6NmrAQE) | [Download Retrospective 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Retrospective%20-%20Team%205%20Code%20Avengers.mp4)
+2. [Watch Retrospective 2]() | [Download Retrospective 2 Video]()
 
 ### Team Working Agreement
 
@@ -110,6 +117,17 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 
 ## Additional Project Artifacts
+
+### Architecture/UML Diagrams
+[High-Level System Diagram]()
+<br/>
+[Architecture Diagram]()
+<br/>
+[Sequence Diagram]()
+<br/>
+[Entity/Relationship Diagram]()
+<br/>
+[Class Diagram]()
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
