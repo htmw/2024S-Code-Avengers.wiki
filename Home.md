@@ -112,22 +112,20 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20Code%20Avengers.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20Code%20Avengers.docx">Download Team Working Agreement as Word Document</a>
 
-
-***
-
-
-## Additional Project Artifacts
-
 ### Architecture/UML Diagrams
-[High-Level System Diagram]()
-<br/>
-[Architecture Diagram]()
+
+[Conceptual Architecture Diagram]()
 <br/>
 [Sequence Diagram]()
 <br/>
 [Entity/Relationship Diagram]()
 <br/>
 [Class Diagram]()
+***
+
+
+## Additional Project Artifacts
+
 
 ### Product Personas
 [Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
