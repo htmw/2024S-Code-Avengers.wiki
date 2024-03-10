@@ -126,7 +126,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 ## Architecture/UML Diagrams
 
-[Conceptual Architecture Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Code-Avengers/commit/fe1c65f577104fec1ee808a13c1a49e0291f0158)
 <br/>
 [Sequence Diagram]()
 <br/>
