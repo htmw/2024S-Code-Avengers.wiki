@@ -101,6 +101,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br /> 2c. [Link to Prototype](https://www.figma.com/proto/dPc7Fwxgiw6ZiM3CnyzSxY/Book-Buddy-Prototype?page-id=0%3A1&type=design&node-id=1-9&viewport=133%2C357%2C0.05&t=O1kUUqjhEyy5Iz6R-1&scaling=scale-down&starting-point-node-id=1%3A9&mode=design)
 
 
 ### Retrospectives
