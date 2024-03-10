@@ -93,58 +93,63 @@ The site itself will contain a modern UI with wish list features and full e-comm
 ## CS691 - Spring 2024 Deliverables
 
 
-### Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
+### Sprint 1
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/LANPGVVcjNg) | [Download Presentation 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Team%205%20Code%20Avengers.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+### Sprint 2
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
 <br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br /> 2c. [Link to Prototype](https://www.figma.com/proto/dPc7Fwxgiw6ZiM3CnyzSxY/Book-Buddy-Prototype?page-id=0%3A1&type=design&node-id=1-9&viewport=133%2C357%2C0.05&t=O1kUUqjhEyy5Iz6R-1&scaling=scale-down&starting-point-node-id=1%3A9&mode=design)
 <br/> 2d. [Demo Video]()
+<br/> 2e. [Sprint 2 Source Code]()
 
+### Sprint 3
 3. [Watch Deliverable 3 Presentation Video]() | [Download Presentation 3 Video]()
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br/> 3c. [Technical Paper as PDF]() | <a id="raw-url" href="">Download Deliverable 3 Technical Paper as Word Document</a>
 <br/> 3d. [Demo 2 Video]()
 
+### Sprint 4
 4. [Watch Deliverable 4 Presentation Video]() | [Download Presentation 4 Video]()
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/> 4c. [Technical Paper as PDF]() | <a id="raw-url" href="">Download Deliverable 3 Technical Paper as Word Document</a>
 <br/> 4d. [Demo 3 Video]()
 
+## Sprint Burndown Charts and Completed Tasks
+1. [Sprint 1 Completed Tasks]()
+2. [Sprint 2 Completed Tasks]() | [Sprint 2 Burndown Chart]()
 
 
-### Retrospectives
+## Retrospectives
 
 1. [Watch Retrospective 1](https://www.youtube.com/watch?v=6Nb_6NmrAQE) | [Download Retrospective 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Retrospective%20-%20Team%205%20Code%20Avengers.mp4)
 2. [Watch Retrospective 2]() | [Download Retrospective 2 Video]()
 2. [Watch Retrospective 3]() | [Download Retrospective 3 Video]()
 2. [Watch Retrospective 4]() | [Download Retrospective 4 Video]()
 
-### Team Working Agreement
+## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20Code%20Avengers.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Team%20Working%20Agreement/Team%20Working%20Agreement%20-%20Code%20Avengers.docx">Download Team Working Agreement as Word Document</a>
 
-### Architecture/UML Diagrams
+## Architecture/UML Diagrams
 
 [Conceptual Architecture Diagram]()
 <br/>
 [Sequence Diagram]()
 <br/>
-[Entity/Relationship Diagram]()
-<br/>
-[Class Diagram]()
 ***
 
 
-## Additional Project Artifacts
+# Additional Project Artifacts
+ 
 
-
-### Product Personas
+## Product Personas
 [Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
 <br/>
 [Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%202.png)
@@ -152,13 +157,13 @@ The site itself will contain a modern UI with wish list features and full e-comm
 [Persona 3](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%203.png)
 
 
-### User Stories
+## User Stories
 [User Stories as PDF]() | [User Stories as Excel]()
 
-### Acceptance Criteria
+## Acceptance Criteria
 [Acceptance Criteria as PDF]() | [Acceptance Criteria as Excel]()
 
-### Test Cases
+## Test Cases
 [Test Cases as PDF]() | [Test Cases as Excel]()
 
 ***
