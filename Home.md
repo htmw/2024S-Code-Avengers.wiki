@@ -134,3 +134,13 @@ The site itself will contain a modern UI with wish list features and full e-comm
 [Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%202.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%203.png)
+
+
+### User Stories
+[User Stories as PDF]() | [User Stories as Excel]()
+
+### Acceptance Criteria
+[Acceptance Criteria as PDF]() | [Acceptance Criteria as Excel]()
+
+### Test Cases
+[Test Cases as PDF]() | [Test Cases as Excel]()
