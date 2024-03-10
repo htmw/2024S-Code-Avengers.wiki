@@ -13,7 +13,7 @@ We plan to create a website that can function as a book e-commerce site with a r
 The ML Model will take different diversity metrics into account and be able to find new authors, books, or genres of writing that they user will be interested in.
 The site itself will contain a modern UI with wish list features and full e-commerce functionality. 
 
-[Project Description as PDF]() |  [Project Description as Word Document]()
+[Project Description as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%201%20Presentation%20Files/Project%20Description%20-%20Book%20Buddy%20-%20Code%20Avengers.pdf) |  [Download Project Description as Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Project%20Description%20-%20Book%20Buddy%20-%20Code%20Avengers.docx)
 
 
 # Team Members
