@@ -128,7 +128,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Conceptual%20Architecture%20-%20Book%20Buddy%20-%20Code%20Avengers.jpg)
 <br/>
-[Sequence Diagram]()
+[Sequence Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Sequence%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.jpeg)
 <br/>
 ***
 
