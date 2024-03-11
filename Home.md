@@ -145,10 +145,10 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 
 ## User Stories
-[User Stories as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/User%20Stories%3AAcceptance%20Criteria%3ATest%20Cases/User%20Stories%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [User Stories as Excel]()
+[User Stories as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/User%20Stories%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024S-Code-Avengers/raw/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/User%20Stories%20-%20Code%20Avengers%20-%20Book%20Buddy.xlsx)
 
 ## Acceptance Criteria
-[Acceptance Criteria as PDF]() | [Acceptance Criteria as Excel]()
+[Acceptance Criteria as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/Acceptance%20Criteria%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024S-Code-Avengers/raw/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/Acceptance%20Criteria%20-%20Code%20Avengers%20-%20Book%20Buddy.xlsx)
 
 ## Test Cases
 [Test Cases as PDF]() | [Test Cases as Excel]()
