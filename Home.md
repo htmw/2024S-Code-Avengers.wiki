@@ -126,7 +126,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 ## Architecture/UML Diagrams
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Code-Avengers/commit/fe1c65f577104fec1ee808a13c1a49e0291f0158)
+[Conceptual Architecture Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Conceptual%20Architecture%20-%20Book%20Buddy%20-%20Code%20Avengers.jpg)
 <br/>
 [Sequence Diagram]()
 <br/>
@@ -137,15 +137,15 @@ The site itself will contain a modern UI with wish list features and full e-comm
  
 
 ## Product Personas
-[Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201.png)
+[Persona 1](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%201%20-%20Code%20Avengers%20-%20Book%20Buddy.png)
 <br/>
-[Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%202.png)
+[Persona 2](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%202%20-%20Code%20Avengers%20-%20Book%20Buddy.png)
 <br/> 
-[Persona 3](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%203.png)
+[Persona 3](https://github.com/htmw/2024S-Code-Avengers/blob/main/Personas/User%20Persona%203%20-%20Code%20Avengers%20-%20Book%20Buddy.png)
 
 
 ## User Stories
-[User Stories as PDF]() | [User Stories as Excel]()
+[User Stories as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/User%20Stories%3AAcceptance%20Criteria%3ATest%20Cases/User%20Stories%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [User Stories as Excel]()
 
 ## Acceptance Criteria
 [Acceptance Criteria as PDF]() | [Acceptance Criteria as Excel]()
