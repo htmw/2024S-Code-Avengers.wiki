@@ -108,7 +108,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Completed Tasks]()
-2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%20Tasks%20and%20Charts/Sprint%202%20Tasks%20and%20Stories%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [Sprint 2 Burndown Chart]()
+2. [Sprint 2 Completed Tasks](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%20Tasks%20and%20Charts/Sprint%202%20Tasks%20and%20Stories%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [Sprint 2 Burndown Chart](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%20Tasks%20and%20Charts/Burndown%20Chart%20for%20Sprint%202%20-%20Code%20Avengers%20-%20Book%20Buddy.png)
 
 
 ## Retrospectives
