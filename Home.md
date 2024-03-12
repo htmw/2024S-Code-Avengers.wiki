@@ -84,8 +84,8 @@ The site itself will contain a modern UI with wish list features and full e-comm
 
 ### Sprint 2
 2. [Watch Deliverable 2 Presentation Video]() | [Download Presentation 2 Video]()
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%202%20Presentation%20Files/Sprint%202%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%202%20Presentation%20Files/Sprint%202%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br /> 2c. [Link to Prototype](https://www.figma.com/proto/dPc7Fwxgiw6ZiM3CnyzSxY/Book-Buddy-Prototype?page-id=0%3A1&type=design&node-id=1-9&viewport=133%2C357%2C0.05&t=O1kUUqjhEyy5Iz6R-1&scaling=scale-down&starting-point-node-id=1%3A9&mode=design)
 <br/> 2d. [Demo Video]()
 <br/> 2e. [Sprint 2 Source Code]()
