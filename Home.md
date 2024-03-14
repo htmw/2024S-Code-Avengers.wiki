@@ -114,7 +114,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 ## Retrospectives
 
 1. [Watch Retrospective 1](https://www.youtube.com/watch?v=6Nb_6NmrAQE) | [Download Retrospective 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Retrospective%20-%20Team%205%20Code%20Avengers.mp4)
-2. [Watch Retrospective 2]() | [Download Retrospective 2 Video]()
+2. [Watch Retrospective 2](https://youtu.be/e3iG2ohfn1E) | [Download Retrospective 2 Video]()
 <!---
 3. [Watch Retrospective 3]() | [Download Retrospective 3 Video]()
 4. [Watch Retrospective 4]() | [Download Retrospective 4 Video]()
