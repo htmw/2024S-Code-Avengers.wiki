@@ -133,6 +133,8 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 <br/>
 [Sequence Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Sequence%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.jpeg)
 <br/>
+[Class Diagram]()
+<br/>
 ***
 
 
