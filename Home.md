@@ -90,14 +90,15 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 <br/> 2d. [Demo Video](https://youtu.be/_WQJ5R6s1QA) | [Download Demo Video as MP4](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%202%20Presentation%20Files/Sprint%202%20Demo%20-%20Code%20Avengers%20-%20Book%20Buddy.mp4)
 <br/> 2e. [Sprint 2 Frontend Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/frontend) | [Sprint 2 Machine Learning Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/machine-learning)
 
-<!---
+
 ### Sprint 3
 3. [Watch Deliverable 3 Presentation Video]() | [Download Presentation 3 Video]()
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br/> 3c. [Technical Paper as PDF]() | <a id="raw-url" href="">Download Deliverable 3 Technical Paper as Word Document</a>
-<br/> 3d. [Demo 2 Video]()
+<br/> 3d. [Demo 2 Video]() | [Download Demo 2 Video as MP4]()
 
+<!---
 ### Sprint 4
 4. [Watch Deliverable 4 Presentation Video]() | [Download Presentation 4 Video]()
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
