@@ -73,8 +73,13 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-plain-wordmark.svg" title="PyTorch" alt="PyTorch" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="120" height="120" />
 
-# CS691 - Spring 2024 Deliverables
+# Book Buddy - Final Artifacts
+## Application Manuals
+### Book Buddy Technical Paper
+[Technical Paper as PDF]() | <a id="raw-url" href="">Download Deliverable 3 Technical Paper as Word Document</a>
 
+
+# CS691 Deliverables
 
 ## Presentations (Sprint Reviews)
 ### Sprint 1
@@ -95,9 +100,8 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 3. [Watch Deliverable 3 Presentation Video]() | [Download Presentation 3 Video]()
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br/> 3c. [Technical Paper as PDF]() | <a id="raw-url" href="">Download Deliverable 3 Technical Paper as Word Document</a>
-<br/> 3d. [Demo 2 Video]() | [Download Demo 2 Video as MP4]()
-<br/> 3e. [Sprint 3 Source Code]()
+<br/> 3c. [Demo 2 Video]() | [Download Demo 2 Video as MP4]()
+<br/> 3d. [Sprint 3 Source Code]()
 
 <!---
 ### Sprint 4
