@@ -101,7 +101,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br/> 3c. [Demo 2 Video]() | [Download Demo 2 Video as MP4]()
-<br/> 3d. [Sprint 3 Source Code]()
+<br/> 3d. [Sprint 3 Backend Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/bookbuddy) | [Sprint 3 Fronted Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/frontend)
 
 <!---
 ### Sprint 4
