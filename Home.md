@@ -64,7 +64,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 </table>
 
 # Product Design
-For our product, we plan to implement the front end using ReactJS. We will use Firebase to integrate user signup/login functionality. We are also using Firebase to set up payments using the Stripe API. Our main application database will be a PostgreSQL instance, and we are using Java with the Spring Framework to build a REST API for the backend. The machine learning recommender model will be a seperate API written in Python, which the front end will call when recommendations are neeeded.
+For our product, we plan to implement the front end using ReactJS. We will use Firebase to integrate user signup/login functionality. We are using the Stripe API to process payments for our system. Our main application database will be a PostgreSQL instance, and we are using Java with the Spring Framework to build a REST API for the backend. The machine learning recommender model will be a separate API written in Python, which the front end will call when recommendations are needed.
 
 # Languages and Tools
 
