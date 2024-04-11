@@ -97,10 +97,10 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 
 ### Sprint 3
-3. [Watch Deliverable 3 Presentation Video]() | [Download Presentation 3 Video]()
-<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
-<br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br/> 3c. [Demo 2 Video]() | [Download Demo 2 Video as MP4]()
+3. [Watch Deliverable 3 Presentation Video](https://youtu.be/vsRdxT9argU) | [Download Presentation 3 Video]()
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%203%20Presentation%20Files/Sprint%203%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%203%20Presentation%20Files/Sprint%203%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br/> 3c. [Demo 2 Video](https://youtu.be/PvB6hS8Jo9k) | [Download Demo 2 Video as MP4]()
 <br/> 3d. [Sprint 3 Backend Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/bookbuddy) | [Sprint 3 Fronted Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/frontend)
 
 <!---
