@@ -27,6 +27,7 @@ The site itself will contain a modern UI with wish list features and full e-comm
 	<em>Scrum Master/Developer</em>
 	</br>
 	<br>(<a href="mailto:jk52340n@pace.edu">jk52340n@pace.edu</a>)</br>
+        <br>(<a href="mailto:jkarolyjr@gmail.com">jkarolyjr@gmail.com</a>)</br>
     </td>
     <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/120515043?v=4" width="250">
 	<br />Dhanasri Salla
