@@ -77,7 +77,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 # Book Buddy - Final Artifacts
 ## Application Manuals
 ### Book Buddy Technical Paper
-[Technical Paper as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Techinal%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Techinal%20Paper.docx">Download Technical Paper as Word Document</a>
+[Technical Paper as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
 
 # CS691 Deliverables
