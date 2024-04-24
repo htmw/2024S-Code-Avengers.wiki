@@ -136,10 +136,12 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 [Conceptual Architecture Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Conceptual%20Architecture%20-%20Book%20Buddy%20-%20Code%20Avengers.jpg)
 <br/>
-[Sequence Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Sequence%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.jpeg)
-<br/>
 [Class Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Class%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.jpg)
 <br/>
+[[Context Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Context%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.jpg)
+[ER Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/ER%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.jpeg)
+[Sequence Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Sequence%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.png)
+[State Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/State%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.png)
 ***
 
 
