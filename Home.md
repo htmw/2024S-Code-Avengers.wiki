@@ -75,7 +75,14 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-plain-wordmark.svg" title="PyTorch" alt="PyTorch" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="120" height="120" />
 
 # Book Buddy - Final Artifacts
+## Final MVP Demo
+[Watch MVP Demo]() | [Download MVP Demo as MP4]()
+
 ## Application Manuals
+### Deployment Manual
+[Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+### API Documentation
+[API Documentation as PDF]() | [Download API Documentation as a Word Document]()
 ### Book Buddy Technical Paper
 [Technical Paper as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
