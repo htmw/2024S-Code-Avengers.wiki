@@ -104,14 +104,14 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 <br/> 3c. [Demo 2 Video](https://youtu.be/PvB6hS8Jo9k) | [Download Demo 2 Video as MP4](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%203%20Presentation%20Files/Sprint%203%20Demo%20-%20Code%20Avengers.mp4)
 <br/> 3d. [Sprint 3 Backend Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/bookbuddy) | [Sprint 3 Fronted Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/frontend)
 
-<!---
+
 ### Sprint 4
 4. [Watch Deliverable 4 Presentation Video]() | [Download Presentation 4 Video]()
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/> 4c. [Technical Paper as PDF]() | <a id="raw-url" href="">Download Deliverable 3 Technical Paper as Word Document</a>
 <br/> 4d. [Demo 3 Video]()
---->
+
 
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%20Tasks%20and%20Charts/Sprint%201%20Tasks%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
@@ -124,9 +124,8 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 1. [Watch Retrospective 1](https://www.youtube.com/watch?v=6Nb_6NmrAQE) | [Download Retrospective 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Retrospective%20-%20Team%205%20Code%20Avengers.mp4)
 2. [Watch Retrospective 2](https://youtu.be/e3iG2ohfn1E) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%202%20Presentation%20Files/Sprint%202%20Retrospective%20-%20Code%20Avengers%20-%20Book%20Buddy.mp4)
 3. [Watch Retrospective 3](https://www.youtube.com/watch?v=Iuaj0erFomg) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%203%20Presentation%20Files/Sprint%203%20Retrospective%20-%20Code%20Avengers%20-%20Book%20Buddy.mp4)
-<!---
 4. [Watch Retrospective 4]() | [Download Retrospective 4 Video]()
---->
+
 
 ## Team Working Agreement
 
@@ -169,3 +168,4 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 [Sprint 2 Test Cases as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/Sprint%202%20Test%20Cases%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [Download Sprint 2 Test Cases as Excel Workbook](https://github.com/htmw/2024S-Code-Avengers/raw/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/Sprint%202%20Test%20Cases%20-%20Code%20Avengers%20-%20Book%20Buddy.xlsx)
 <br/>
 [Sprint 3 Test Cases as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/Sprint%203%20Test%20Cases%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf) | [Download Sprint 3 Test Cases as Excel Workbook](https://github.com/htmw/2024S-Code-Avengers/raw/main/User%20Stories-Acceptance%20Criteria-Test%20Cases/Sprint%203%20Test%20Cases%20-%20Code%20Avengers%20-%20Book%20Buddy.xlsx)
+[Sprint 4 Test Cases as PDF]() | [Sprint 4 Test Cases as Excel Workbook]()
