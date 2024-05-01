@@ -151,6 +151,8 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 [Sequence Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/Sequence%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.png)
 <br/>
 [State Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/State%20Diagram%20-%20Book%20Buddy%20-%20Code%20Avengers.png)
+<br/>
+[UseCase Diagram](https://github.com/htmw/2024S-Code-Avengers/blob/main/Diagrams/UseCase%20Diagram-%20Book%20Buddy%20-%20Code%20Avengers.jpg)
 ***
 
 
