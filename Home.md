@@ -81,6 +81,8 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 ## Application Manuals
 ### Deployment Manual
 [Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+### User Manual
+[User Manual as PDF]() | [Download User Manual as Word Document]()
 ### API Documentation
 [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
 ### Book Buddy Technical Paper
