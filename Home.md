@@ -80,9 +80,9 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 ## Application Manuals
 ### Deployment Manual
-[Deployment Manual as PDF]() | [Download Deployment Manual as Word Document]()
+[Deployment Manual as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-Deployment%20Manual.docx)
 ### User Manual
-[User Manual as PDF]() | [Download User Manual as Word Document]()
+[User Manual as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20User%20Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20User%20Manual.docx)
 ### API Documentation
 [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
 ### Book Buddy Technical Paper
