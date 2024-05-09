@@ -84,7 +84,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 ### User Manual
 [User Manual as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20User%20Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20User%20Manual.docx)
 ### API Documentation
-[API Documentation as PDF]() | [Download API Documentation as a Word Document]()
+[API Documentation on Swagger](https://app.swaggerhub.com/apis-docs/PAJK87/Book-Buddy-API/1.0) | [API Documentation as PDF]() | [Download API Documentation as a Word Document]()
 ### Book Buddy Technical Paper
 [Technical Paper as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Project%20Artifacts/Book%20Buddy%20-%20Code%20Avengers%20-%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
