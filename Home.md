@@ -67,6 +67,10 @@ The site itself will contain a modern UI with wish list features and full e-comm
 # Product Design
 For our product, we plan to implement the front end using ReactJS. We will use Firebase to integrate user signup/login functionality. We are using the Stripe API to process payments for our system. Our main application database will be a PostgreSQL instance, and we are using Java with the Spring Framework to build a REST API for the backend. The machine learning recommender model will be a separate API written in Python, which the front end will call when recommendations are needed.
 
+<img width="1624" alt="Screenshot 2024-05-08 at 8 18 49 PM" src="https://github.com/htmw/2024S-Code-Avengers/assets/64671049/796b92b6-1c57-4751-8d98-c72c10e0724c">
+<img width="1596" alt="Screenshot 2024-05-08 at 8 34 49 PM" src="https://github.com/htmw/2024S-Code-Avengers/assets/64671049/cf58bae0-d915-40a9-a218-ed45c5c42c29">
+
+
 # Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" title="ReactJS" alt="ReactJS" width="120" height="120" />&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain-wordmark.svg" title="HTML5" alt="HTML5" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" title="CSS3" alt="CSS3" width="120" height="120" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg" title="firebase" alt="firebase" width="120" height="120" />
