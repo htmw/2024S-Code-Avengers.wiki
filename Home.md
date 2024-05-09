@@ -76,7 +76,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 # Book Buddy - Final Artifacts
 ## Final MVP Demo
-[Watch MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4]()
+[Watch MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%204%20Presentation%20Files/MVP%20Demo.mp4)
 
 ## Application Manuals
 ### Deployment Manual
@@ -116,9 +116,9 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 ### Sprint 4
 4. [Watch Deliverable 4 Presentation Video](https://youtu.be/9h1Va213a6I) | [Download Presentation 4 Video]()
-<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
-<br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br/> 4c. [MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4]()
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/2024S-Code-Avengers/blob/main/Sprint%204%20Presentation%20Files/Sprint%204%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%204%20Presentation%20Files/Sprint%204%20Presentation%20-%20Code%20Avengers%20-%20Book%20Buddy.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br/> 4c. [MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%204%20Presentation%20Files/MVP%20Demo.mp4)
 <br/> 4d. [MVP Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/Codebase)
 
 
