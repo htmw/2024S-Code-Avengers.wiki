@@ -76,7 +76,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 # Book Buddy - Final Artifacts
 ## Final MVP Demo
-[Watch MVP Demo]() | [Download MVP Demo as MP4]()
+[Watch MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4]()
 
 ## Application Manuals
 ### Deployment Manual
@@ -115,10 +115,10 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 
 
 ### Sprint 4
-4. [Watch Deliverable 4 Presentation Video]() | [Download Presentation 4 Video]()
+4. [Watch Deliverable 4 Presentation Video](https://youtu.be/9h1Va213a6I) | [Download Presentation 4 Video]()
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br/> 4c. [MVP Demo]() | [Download MVP Demo as MP4]()
+<br/> 4c. [MVP Demo](https://youtu.be/v7z2baMKfqc) | [Download MVP Demo as MP4]()
 <br/> 4d. [MVP Source Code](https://github.com/htmw/2024S-Code-Avengers/tree/main/Codebase)
 
 
@@ -133,7 +133,7 @@ For our product, we plan to implement the front end using ReactJS. We will use F
 1. [Watch Retrospective 1](https://www.youtube.com/watch?v=6Nb_6NmrAQE) | [Download Retrospective 1 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%201%20Presentation%20Files/Sprint%201%20Retrospective%20-%20Team%205%20Code%20Avengers.mp4)
 2. [Watch Retrospective 2](https://youtu.be/e3iG2ohfn1E) | [Download Retrospective 2 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%202%20Presentation%20Files/Sprint%202%20Retrospective%20-%20Code%20Avengers%20-%20Book%20Buddy.mp4)
 3. [Watch Retrospective 3](https://www.youtube.com/watch?v=Iuaj0erFomg) | [Download Retrospective 3 Video](https://github.com/htmw/2024S-Code-Avengers/raw/main/Sprint%203%20Presentation%20Files/Sprint%203%20Retrospective%20-%20Code%20Avengers%20-%20Book%20Buddy.mp4)
-4. [Watch Retrospective 4]() | [Download Retrospective 4 Video]()
+4. [Watch Retrospective 4](https://youtu.be/-DFJWAxTXAQ) | [Download Retrospective 4 Video]()
 
 
 ## Team Working Agreement
